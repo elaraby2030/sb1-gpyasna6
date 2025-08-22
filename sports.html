@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الرياضة - الأخبار اليوم</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sports.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="top-bar">
+      <div class="container">
+        <div class="date-weather">
+          <span id="current-date"></span>
+          <span class="separator">|</span>
+          <span>الرياض: 24°</span>
+        </div>
+        <div class="social-links">
+          <a href="#" aria-label="فيسبوك"><i class="icon-facebook"></i></a>
+          <a href="#" aria-label="تويتر"><i class="icon-twitter"></i></a>
+          <a href="#" aria-label="انستغرام"><i class="icon-instagram"></i></a>
+          <a href="#" aria-label="يوتيوب"><i class="icon-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="main-header">
+      <div class="container">
+        <div class="logo">
+          <a href="index.html">
+            <h1>الأخبار اليوم</h1>
+          </a>
+        </div>
+        <div class="theme-toggle">
+          <button id="theme-switch" aria-label="تبديل المظهر">
+            <i class="icon-moon"></i>
+          </button>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="القائمة">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="main-navigation">
+      <div class="container">
+        <ul class="nav-menu">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li class="active"><a href="sports.html">الرياضة</a></li>
+          <li><a href="culture.html">الثقافة</a></li>
+          <li><a href="economy.html">الاقتصاد</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+        <div class="search-form">
+          <form>
+            <input type="text" placeholder="ابحث هنا...">
+            <button type="submit" aria-label="بحث"><i class="icon-search"></i></button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <div class="breaking-news">
+      <div class="container">
+        <div class="label">عاجل</div>
+        <div class="ticker-wrapper">
+          <ul class="ticker-news" id="breaking-news-ticker">
+            <li><a href="#">المنتخب الوطني يتأهل إلى نهائيات كأس العالم بعد فوز مثير</a></li>
+            <li><a href="#">نادي الهلال يتوج بطلاً للدوري للمرة العاشرة على التوالي</a></li>
+            <li><a href="#">لاعب منتخب السلة يحطم الرقم القياسي في عدد النقاط بمباراة واحدة</a></li>
+            <li><a href="#">اتحاد كرة القدم يعلن عن استضافة بطولة دولية العام المقبل</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sports Hero Section -->
+  <section class="sports-hero">
+    <div class="container">
+      <div class="page-title">
+        <h1>أخبار الرياضة</h1>
+        <p>آخر أخبار وتحليلات عالم الرياضة محلياً وعالمياً</p>
+      </div>
+      <div class="sports-tabs">
+        <ul class="tab-links">
+          <li class="active"><a href="#all">جميع الرياضات</a></li>
+          <li><a href="#football">كرة القدم</a></li>
+          <li><a href="#basketball">كرة السلة</a></li>
+          <li><a href="#tennis">التنس</a></li>
+          <li><a href="#motorsports">رياضة المحركات</a></li>
+          <li><a href="#olympics">الألعاب الأولمبية</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top News -->
+  <section class="top-sports-news">
+    <div class="container">
+      <div class="main-news">
+        <div class="news-image">
+          <img src="https://images.pexels.com/photos/46798/the-ball-stadion-football-the-pitch-46798.jpeg" alt="صورة خبر رياضي">
+          <div class="category">كرة القدم</div>
+        </div>
+        <div class="news-content">
+          <h2>المنتخب الوطني يتأهل لكأس العالم بعد مباراة تاريخية</h2>
+          <p>في إنجاز تاريخي، حقق منتخبنا الوطني لكرة القدم التأهل إلى نهائيات كأس العالم بعد فوزه المثير في المباراة الفاصلة. وسط أجواء حماسية وحضور جماهيري كبير، قدم اللاعبون أداءً بطولياً أثار إعجاب المتابعين والمحللين الرياضيين...</p>
+          <div class="news-meta">
+            <span class="time">منذ 3 ساعات</span>
+            <span class="author">بقلم: محمد الشهري</span>
+          </div>
+          <a href="#" class="read-more">اقرأ المزيد</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Sports News -->
+  <section class="latest-sports-news">
+    <div class="container">
+      <div class="section-header">
+        <h2>أحدث الأخبار الرياضية</h2>
+      </div>
+      <div class="sports-news-grid">
+        <div class="news-card">
+          <div class="card-image">
+            <img src="https://images.pexels.com/photos/274422/pexels-photo-274422.jpeg" alt="صورة خبر رياضي">
+            <div class="category">كرة القدم</div>
+          </div>
+          <div class="card-content">
+            <h3>نادي الهلال يعلن التعاقد مع نجم عالمي في صفقة قياسية</h3>
+            <p>أعلن نادي الهلال رسمياً عن إتمام صفقة انضمام النجم العالمي إلى صفوفه في صفقة تعد الأكبر في تاريخ الدوري...</p>
+            <div class="card-meta">
+              <span class="time">منذ 5 ساعات</span>
+              <span class="comments">45 تعليق</span>
+            </div>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-image">
+            <img src="https://images.pexels.com/photos/358042/pexels-photo-358042.jpeg" alt="صورة خبر رياضي">
+            <div class="category">كرة السلة</div>
+          </div>
+          <div class="card-content">
+            <h3>منتخب السلة يحقق فوزاً كبيراً في بطولة آسيا ويتأهل للنهائيات</h3>
+            <p>حقق منتخب كرة السلة فوزاً مستحقاً على نظيره الصيني بفارق 15 نقطة، ليضمن تأهله إلى الدور النهائي من البطولة الآسيوية...</p>
+            <div class="card-meta">
+              <span class="time">منذ 8 ساعات</span>
+              <span class="comments">32 تعليق</span>
+            </div>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-image">
+            <img src="https://images.pexels.com/photos/4666750/pexels-photo-4666750.jpeg" alt="صورة خبر رياضي">
+            <div class="category">تنس</div>
+          </div>
+          <div class="card-content">
+            <h3>البطل العربي يتوج بلقب بطولة دولية للتنس للمرة الثالثة</h3>
+            <p>توج اللاعب العربي بلقب البطولة الدولية للتنس بعد فوزه في المباراة النهائية على منافسه البلجيكي في مباراة ماراثونية...</p>
+            <div class="card-meta">
+              <span class="time">منذ 12 ساعة</span>
+              <span class="comments">28 تعليق</span>
+            </div>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-image">
+            <img src="https://images.pexels.com/photos/12719111/pexels-photo-12719111.jpeg" alt="صورة خبر رياضي">
+            <div class="category">رياضة المحركات</div>
+          </div>
+          <div class="card-content">
+            <h3>السائق الوطني يحقق المركز الثاني في سباق الجائزة الكبرى</h3>
+            <p>حقق السائق الوطني إنجازاً جديداً بحصوله على المركز الثاني في سباق الجائزة الكبرى، محققاً أفضل نتيجة له في الموسم الحالي...</p>
+            <div class="card-meta">
+              <span class="time">منذ يوم واحد</span>
+              <span class="comments">36 تعليق</span>
+            </div>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-image">
+            <img src="https://images.pexels.com/photos/3621104/pexels-photo-3621104.jpeg" alt="صورة خبر رياضي">
+            <div class="category">سباحة</div>
+          </div>
+          <div class="card-content">
+            <h3>سباحة وطنية تحطم الرقم القياسي في بطولة العالم</h3>
+            <p>نجحت السباحة الوطنية في تحطيم الرقم القياسي لسباق 200 متر حرة خلال منافسات بطولة العالم المقامة حالياً في العاصمة...</p>
+            <div class="card-meta">
+              <span class="time">منذ يومين</span>
+              <span class="comments">41 تعليق</span>
+            </div>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-image">
+            <img src="https://images.pexels.com/photos/3763705/pexels-photo-3763705.jpeg" alt="صورة خبر رياضي">
+            <div class="category">كرة يد</div>
+          </div>
+          <div class="card-content">
+            <h3>منتخب كرة اليد يستعد للبطولة العربية بمعسكر تدريبي مكثف</h3>
+            <p>بدأ منتخب كرة اليد معسكراً تدريبياً مكثفاً استعداداً للمشاركة في البطولة العربية التي ستنطلق الشهر المقبل...</p>
+            <div class="card-meta">
+              <span class="time">منذ 3 أيام</span>
+              <span class="comments">19 تعليق</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pagination">
+        <a href="#" class="prev" aria-label="السابق"><i class="icon-chevron-right"></i></a>
+        <a href="#" class="active">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#">4</a>
+        <span>...</span>
+        <a href="#">10</a>
+        <a href="#" class="next" aria-label="التالي"><i class="icon-chevron-left"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sports Stats -->
+  <section class="sports-stats">
+    <div class="container">
+      <div class="section-header">
+        <h2>إحصائيات ونتائج</h2>
+      </div>
+      <div class="tabs-container">
+        <div class="tabs-header">
+          <button class="tab-button active" data-tab="league-table">جدول الدوري</button>
+          <button class="tab-button" data-tab="top-scorers">الهدافون</button>
+          <button class="tab-button" data-tab="upcoming-matches">المباريات القادمة</button>
+        </div>
+        <div class="tabs-content">
+          <div class="tab-pane active" id="league-table">
+            <div class="table-responsive">
+              <table class="stats-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>الفريق</th>
+                    <th>لعب</th>
+                    <th>فاز</th>
+                    <th>تعادل</th>
+                    <th>خسر</th>
+                    <th>له</th>
+                    <th>عليه</th>
+                    <th>النقاط</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>الهلال</td>
+                    <td>25</td>
+                    <td>20</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>58</td>
+                    <td>15</td>
+                    <td>63</td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>النصر</td>
+                    <td>25</td>
+                    <td>18</td>
+                    <td>4</td>
+                    <td>3</td>
+                    <td>52</td>
+                    <td>18</td>
+                    <td>58</td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>الأهلي</td>
+                    <td>25</td>
+                    <td>16</td>
+                    <td>5</td>
+                    <td>4</td>
+                    <td>45</td>
+                    <td>22</td>
+                    <td>53</td>
+                  </tr>
+                  <tr>
+                    <td>4</td>
+                    <td>الاتحاد</td>
+                    <td>25</td>
+                    <td>15</td>
+                    <td>6</td>
+                    <td>4</td>
+                    <td>43</td>
+                    <td>24</td>
+                    <td>51</td>
+                  </tr>
+                  <tr>
+                    <td>5</td>
+                    <td>الشباب</td>
+                    <td>25</td>
+                    <td>12</td>
+                    <td>8</td>
+                    <td>5</td>
+                    <td>38</td>
+                    <td>27</td>
+                    <td>44</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="tab-pane" id="top-scorers">
+            <div class="table-responsive">
+              <table class="stats-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>اللاعب</th>
+                    <th>الفريق</th>
+                    <th>الأهداف</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>محمد صلاح</td>
+                    <td>الهلال</td>
+                    <td>22</td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>كريم بنزيما</td>
+                    <td>الاتحاد</td>
+                    <td>18</td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>عمر السومة</td>
+                    <td>الأهلي</td>
+                    <td>16</td>
+                  </tr>
+                  <tr>
+                    <td>4</td>
+                    <td>رونالدو</td>
+                    <td>النصر</td>
+                    <td>15</td>
+                  </tr>
+                  <tr>
+                    <td>5</td>
+                    <td>بافيتيمبي غوميز</td>
+                    <td>الهلال</td>
+                    <td>14</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="tab-pane" id="upcoming-matches">
+            <div class="matches-list">
+              <div class="match-item">
+                <div class="match-date">الجمعة، 20 مارس 2025 - 8:00 مساءً</div>
+                <div class="match-teams">
+                  <div class="team">
+                    <img src="https://via.placeholder.com/30" alt="شعار فريق الهلال" class="team-logo">
+                    <span class="team-name">الهلال</span>
+                  </div>
+                  <div class="match-info">
+                    <span class="vs">VS</span>
+                    <div class="match-stadium">استاد الملك فهد الدولي</div>
+                  </div>
+                  <div class="team">
+                    <img src="https://via.placeholder.com/30" alt="شعار فريق النصر" class="team-logo">
+                    <span class="team-name">النصر</span>
+                  </div>
+                </div>
+              </div>
+              <div class="match-item">
+                <div class="match-date">السبت، 21 مارس 2025 - 6:30 مساءً</div>
+                <div class="match-teams">
+                  <div class="team">
+                    <img src="https://via.placeholder.com/30" alt="شعار فريق الأهلي" class="team-logo">
+                    <span class="team-name">الأهلي</span>
+                  </div>
+                  <div class="match-info">
+                    <span class="vs">VS</span>
+                    <div class="match-stadium">استاد مدينة الملك عبدالله الرياضية</div>
+                  </div>
+                  <div class="team">
+                    <img src="https://via.placeholder.com/30" alt="شعار فريق الاتحاد" class="team-logo">
+                    <span class="team-name">الاتحاد</span>
+                  </div>
+                </div>
+              </div>
+              <div class="match-item">
+                <div class="match-date">الأحد، 22 مارس 2025 - 7:00 مساءً</div>
+                <div class="match-teams">
+                  <div class="team">
+                    <img src="https://via.placeholder.com/30" alt="شعار فريق الشباب" class="team-logo">
+                    <span class="team-name">الشباب</span>
+                  </div>
+                  <div class="match-info">
+                    <span class="vs">VS</span>
+                    <div class="match-stadium">استاد الأمير خالد بن سلطان</div>
+                  </div>
+                  <div class="team">
+                    <img src="https://via.placeholder.com/30" alt="شعار فريق القادسية" class="team-logo">
+                    <span class="team-name">القادسية</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-columns">
+          <div class="footer-column">
+            <div class="footer-logo">
+              <h2>الأخبار اليوم</h2>
+            </div>
+            <p class="footer-description">موقع إخباري شامل يغطي كافة الأحداث المحلية والعالمية في مختلف المجالات بمهنية وموضوعية.</p>
+          </div>
+          <div class="footer-column">
+            <h3>أقسام الموقع</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">الرئيسية</a></li>
+              <li><a href="sports.html">الرياضة</a></li>
+              <li><a href="culture.html">الثقافة</a></li>
+              <li><a href="economy.html">الاقتصاد</a></li>
+              <li><a href="technology.html">التكنولوجيا</a></li>
+              <li><a href="health.html">الصحة</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>روابط مهمة</h3>
+            <ul class="footer-links">
+              <li><a href="about.html">من نحن</a></li>
+              <li><a href="contact.html">تواصل معنا</a></li>
+              <li><a href="privacy.html">سياسة الخصوصية</a></li>
+              <li><a href="terms.html">شروط الاستخدام</a></li>
+              <li><a href="careers.html">وظائف شاغرة</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>النشرة الإخبارية</h3>
+            <p>اشترك في نشرتنا الإخبارية للحصول على آخر الأخبار والتحديثات.</p>
+            <form class="newsletter-form">
+              <input type="email" placeholder="البريد الإلكتروني" required>
+              <button type="submit">اشتراك</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="copyright">جميع الحقوق محفوظة &copy; 2025 الأخبار اليوم</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript Files -->
+  <script src="js/main.js"></script>
+  <script src="js/news-ticker.js"></script>
+  <script src="js/sports.js"></script>
+</body>
+</html>

@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الأخبار اليوم - موقع إخباري شامل</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="top-bar">
+      <div class="container">
+        <div class="date-weather">
+          <span id="current-date"></span>
+          <span class="separator">|</span>
+          <span>الرياض: 24°</span>
+        </div>
+        <div class="social-links">
+          <a href="#" aria-label="فيسبوك"><i class="icon-facebook"></i></a>
+          <a href="#" aria-label="تويتر"><i class="icon-twitter"></i></a>
+          <a href="#" aria-label="انستغرام"><i class="icon-instagram"></i></a>
+          <a href="#" aria-label="يوتيوب"><i class="icon-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="main-header">
+      <div class="container">
+        <div class="logo">
+          <a href="index.html">
+            <h1>الأخبار اليوم</h1>
+          </a>
+        </div>
+        <div class="theme-toggle">
+          <button id="theme-switch" aria-label="تبديل المظهر">
+            <i class="icon-moon"></i>
+          </button>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="القائمة">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="main-navigation">
+      <div class="container">
+        <ul class="nav-menu">
+          <li class="active"><a href="index.html">الرئيسية</a></li>
+          <li><a href="sports.html">الرياضة</a></li>
+          <li><a href="culture.html">الثقافة</a></li>
+          <li><a href="economy.html">الاقتصاد</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+        <div class="search-form">
+          <form>
+            <input type="text" placeholder="ابحث هنا...">
+            <button type="submit" aria-label="بحث"><i class="icon-search"></i></button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <div class="breaking-news">
+      <div class="container">
+        <div class="label">عاجل</div>
+        <div class="ticker-wrapper">
+          <ul class="ticker-news" id="breaking-news-ticker">
+            <li><a href="#">مجلس الوزراء يعلن عن خطة اقتصادية جديدة لدعم المشاريع الصغيرة</a></li>
+            <li><a href="#">افتتاح معرض الكتاب الدولي في العاصمة بمشاركة أكثر من 500 دار نشر</a></li>
+            <li><a href="#">المنتخب الوطني يتأهل إلى نهائيات كأس العالم بعد فوز مثير</a></li>
+            <li><a href="#">إطلاق مبادرة وطنية لدعم المواهب الشابة في مجال التكنولوجيا</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="main-story">
+        <div class="story-image">
+          <img src="https://images.pexels.com/photos/2873486/pexels-photo-2873486.jpeg" alt="صورة الخبر الرئيسي">
+          <div class="category">محلي</div>
+        </div>
+        <div class="story-content">
+          <h2>إطلاق مبادرة وطنية شاملة لتنمية المهارات الرقمية للشباب</h2>
+          <p>أعلنت وزارة التعليم اليوم عن إطلاق مبادرة وطنية طموحة تهدف إلى تأهيل مليون شاب وشابة في مجالات التكنولوجيا الحديثة خلال السنوات الخمس القادمة...</p>
+          <div class="story-meta">
+            <span class="time">منذ ساعتين</span>
+            <span class="comments">23 تعليق</span>
+          </div>
+          <a href="#" class="read-more">اقرأ المزيد</a>
+        </div>
+      </div>
+      <div class="featured-stories">
+        <div class="story-card">
+          <div class="story-image">
+            <img src="https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg" alt="صورة خبر">
+            <div class="category">اقتصاد</div>
+          </div>
+          <h3>ارتفاع مؤشر سوق الأسهم بنسبة 3% في ختام تعاملات اليوم</h3>
+          <div class="story-meta">
+            <span class="time">منذ 4 ساعات</span>
+          </div>
+        </div>
+        <div class="story-card">
+          <div class="story-image">
+            <img src="https://images.pexels.com/photos/3755755/pexels-photo-3755755.jpeg" alt="صورة خبر">
+            <div class="category">رياضة</div>
+          </div>
+          <h3>نادي الهلال يعلن عن تعاقده مع لاعب عالمي جديد</h3>
+          <div class="story-meta">
+            <span class="time">منذ 6 ساعات</span>
+          </div>
+        </div>
+        <div class="story-card">
+          <div class="story-image">
+            <img src="https://images.pexels.com/photos/2774556/pexels-photo-2774556.jpeg" alt="صورة خبر">
+            <div class="category">ثقافة</div>
+          </div>
+          <h3>الإعلان عن الفائزين بجائزة الإبداع الأدبي لهذا العام</h3>
+          <div class="story-meta">
+            <span class="time">منذ 12 ساعة</span>
+          </div>
+        </div>
+        <div class="story-card">
+          <div class="story-image">
+            <img src="https://images.pexels.com/photos/7648047/pexels-photo-7648047.jpeg" alt="صورة خبر">
+            <div class="category">تعليم</div>
+          </div>
+          <h3>وزارة التعليم تعلن عن منح دراسية جديدة للطلاب المتفوقين</h3>
+          <div class="story-meta">
+            <span class="time">منذ 16 ساعة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest News Section -->
+  <section class="latest-news">
+    <div class="container">
+      <div class="section-header">
+        <h2>أحدث الأخبار</h2>
+        <a href="#" class="view-all">عرض الكل</a>
+      </div>
+      <div class="news-grid">
+        <div class="news-card">
+          <div class="card-image">
+            <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg" alt="صورة خبر">
+            <div class="category">تكنولوجيا</div>
+          </div>
+          <div class="card-content">
+            <h3>إطلاق الجيل الجديد من الهواتف الذكية بتقنيات متطورة</h3>
+            <p>أعلنت شركة تكنولوجيا رائدة عن إطلاق أحدث هواتفها الذكية المزودة بتقنيات الذكاء الاصطناعي وكاميرات متطورة...</p>
+            <div class="card-meta">
+              <span class="time">منذ 3 ساعات</span>
+              <span class="comments">15 تعليق</span>
+            </div>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-image">
+            <img src="https://images.pexels.com/photos/327540/pexels-photo-327540.jpeg" alt="صورة خبر">
+            <div class="category">صحة</div>
+          </div>
+          <div class="card-content">
+            <h3>دراسة جديدة تكشف عن فوائد صحية مذهلة للتمارين الصباحية</h3>
+            <p>توصلت دراسة علمية حديثة إلى أن ممارسة التمارين الرياضية في الصباح الباكر تسهم في تحسين الصحة العامة وتعزز الإنتاجية...</p>
+            <div class="card-meta">
+              <span class="time">منذ 5 ساعات</span>
+              <span class="comments">28 تعليق</span>
+            </div>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-image">
+            <img src="https://images.pexels.com/photos/2115217/pexels-photo-2115217.jpeg" alt="صورة خبر">
+            <div class="category">سياحة</div>
+          </div>
+          <div class="card-content">
+            <h3>افتتاح منتجع سياحي فاخر على ساحل البحر الأحمر</h3>
+            <p>تم افتتاح منتجع سياحي فاخر على ساحل البحر الأحمر، يضم مرافق ترفيهية متكاملة وخدمات استثنائية لزواره...</p>
+            <div class="card-meta">
+              <span class="time">منذ 8 ساعات</span>
+              <span class="comments">19 تعليق</span>
+            </div>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-image">
+            <img src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg" alt="صورة خبر">
+            <div class="category">سياسة</div>
+          </div>
+          <div class="card-content">
+            <h3>قمة دولية تناقش سبل تعزيز السلام والاستقرار في المنطقة</h3>
+            <p>انطلقت أمس أعمال القمة الدولية التي تستضيفها العاصمة بمشاركة قادة عدد من الدول لمناقشة الأوضاع الإقليمية...</p>
+            <div class="card-meta">
+              <span class="time">منذ 10 ساعات</span>
+              <span class="comments">34 تعليق</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section class="video-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>أحدث الفيديوهات</h2>
+        <a href="#" class="view-all">عرض الكل</a>
+      </div>
+      <div class="video-slider">
+        <div class="video-item featured-video">
+          <div class="video-thumbnail">
+            <img src="https://images.pexels.com/photos/2983101/pexels-photo-2983101.jpeg" alt="صورة فيديو">
+            <div class="play-button"></div>
+            <div class="video-duration">08:45</div>
+          </div>
+          <div class="video-info">
+            <h3>تقرير خاص: تحديات التنمية المستدامة في المنطقة العربية</h3>
+            <p>يستعرض التقرير أبرز التحديات والفرص المتعلقة بالتنمية المستدامة والمبادرات الناجحة في المنطقة...</p>
+          </div>
+        </div>
+        <div class="video-row">
+          <div class="video-item">
+            <div class="video-thumbnail">
+              <img src="https://images.pexels.com/photos/3205568/pexels-photo-3205568.jpeg" alt="صورة فيديو">
+              <div class="play-button"></div>
+              <div class="video-duration">05:20</div>
+            </div>
+            <div class="video-info">
+              <h3>لقاء حصري مع وزير الاقتصاد حول خطط التنمية الجديدة</h3>
+            </div>
+          </div>
+          <div class="video-item">
+            <div class="video-thumbnail">
+              <img src="https://images.pexels.com/photos/3876394/pexels-photo-3876394.jpeg" alt="صورة فيديو">
+              <div class="play-button"></div>
+              <div class="video-duration">04:15</div>
+            </div>
+            <div class="video-info">
+              <h3>تغطية خاصة لافتتاح مهرجان الثقافة والفنون السنوي</h3>
+            </div>
+          </div>
+          <div class="video-item">
+            <div class="video-thumbnail">
+              <img src="https://images.pexels.com/photos/163452/basketball-dunk-blue-game-163452.jpeg" alt="صورة فيديو">
+              <div class="play-button"></div>
+              <div class="video-duration">03:40</div>
+            </div>
+            <div class="video-info">
+              <h3>أبرز لحظات المباراة النهائية في بطولة كرة السلة المحلية</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Articles -->
+  <section class="featured-articles">
+    <div class="container">
+      <div class="section-header">
+        <h2>أبرز المقالات</h2>
+        <a href="#" class="view-all">عرض الكل</a>
+      </div>
+      <div class="articles-grid">
+        <div class="article-card">
+          <div class="article-image">
+            <img src="https://images.pexels.com/photos/3760529/pexels-photo-3760529.jpeg" alt="صورة مقال">
+          </div>
+          <div class="article-content">
+            <div class="author-info">
+              <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg" alt="صورة الكاتب" class="author-image">
+              <span class="author-name">د. أحمد محمود</span>
+            </div>
+            <h3>مستقبل التعليم في عصر الذكاء الاصطناعي: تحديات وفرص</h3>
+            <p>يناقش المقال التحولات الجذرية التي يشهدها قطاع التعليم مع تطور تقنيات الذكاء الاصطناعي، والفرص والتحديات المرتبطة بهذا التحول...</p>
+            <div class="article-meta">
+              <span class="date">15 مارس 2025</span>
+              <span class="reading-time">7 دقائق للقراءة</span>
+            </div>
+          </div>
+        </div>
+        <div class="article-card">
+          <div class="article-image">
+            <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg" alt="صورة مقال">
+          </div>
+          <div class="article-content">
+            <div class="author-info">
+              <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg" alt="صورة الكاتب" class="author-image">
+              <span class="author-name">د. سارة الخالدي</span>
+            </div>
+            <h3>استراتيجيات فعالة لتحقيق التوازن بين العمل والحياة الشخصية</h3>
+            <p>تستعرض الكاتبة أهم الاستراتيجيات التي تساعد الأفراد على تحقيق التوازن بين متطلبات العمل واحتياجات الحياة الشخصية في ظل ضغوط الحياة المعاصرة...</p>
+            <div class="article-meta">
+              <span class="date">12 مارس 2025</span>
+              <span class="reading-time">5 دقائق للقراءة</span>
+            </div>
+          </div>
+        </div>
+        <div class="article-card">
+          <div class="article-image">
+            <img src="https://images.pexels.com/photos/1181534/pexels-photo-1181534.jpeg" alt="صورة مقال">
+          </div>
+          <div class="article-content">
+            <div class="author-info">
+              <img src="https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg" alt="صورة الكاتب" class="author-image">
+              <span class="author-name">م. خالد العمري</span>
+            </div>
+            <h3>مدن المستقبل الذكية: رؤية تكنولوجية متكاملة للاستدامة والرفاهية</h3>
+            <p>يقدم المقال نظرة شاملة حول مفهوم المدن الذكية والتقنيات المبتكرة التي ستشكل مستقبل المدن، وكيف ستسهم في تحسين جودة الحياة وتحقيق الاستدامة...</p>
+            <div class="article-meta">
+              <span class="date">10 مارس 2025</span>
+              <span class="reading-time">8 دقائق للقراءة</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section class="photo-gallery">
+    <div class="container">
+      <div class="section-header">
+        <h2>معرض الصور</h2>
+        <a href="#" class="view-all">عرض الكل</a>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item large">
+          <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg" alt="صورة معرض">
+          <div class="gallery-caption">
+            <h3>افتتاح المعرض الفني الدولي بمشاركة 50 فنان من مختلف دول العالم</h3>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/2516406/pexels-photo-2516406.jpeg" alt="صورة معرض">
+          <div class="gallery-caption">
+            <h3>سباق الماراثون السنوي يجذب آلاف المشاركين</h3>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/5792641/pexels-photo-5792641.jpeg" alt="صورة معرض">
+          <div class="gallery-caption">
+            <h3>جلسة برلمانية خاصة لمناقشة مشروع قانون جديد</h3>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/2253275/pexels-photo-2253275.jpeg" alt="صورة معرض">
+          <div class="gallery-caption">
+            <h3>حفل تخريج طلاب الجامعة للعام الدراسي الحالي</h3>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.pexels.com/photos/2850347/pexels-photo-2850347.jpeg" alt="صورة معرض">
+          <div class="gallery-caption">
+            <h3>مهرجان الطعام يعرض أشهى المأكولات العالمية</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us Section -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>تواصل معنا</h2>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>معلومات الاتصال</h3>
+          <p>نرحب بآرائكم واستفساراتكم. يمكنكم التواصل معنا من خلال النموذج المرفق أو باستخدام معلومات الاتصال التالية:</p>
+          <ul class="contact-details">
+            <li>
+              <i class="icon-location"></i>
+              <span>شارع الملك فهد، الرياض، المملكة العربية السعودية</span>
+            </li>
+            <li>
+              <i class="icon-phone"></i>
+              <span>+966 11 234 5678</span>
+            </li>
+            <li>
+              <i class="icon-envelope"></i>
+              <span>info@akhbar-alyom.com</span>
+            </li>
+          </ul>
+          <div class="social-links">
+            <a href="#" aria-label="فيسبوك"><i class="icon-facebook"></i></a>
+            <a href="#" aria-label="تويتر"><i class="icon-twitter"></i></a>
+            <a href="#" aria-label="انستغرام"><i class="icon-instagram"></i></a>
+            <a href="#" aria-label="يوتيوب"><i class="icon-youtube"></i></a>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h3>أرسل رسالة</h3>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name">الاسم الكامل</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">الموضوع</label>
+              <input type="text" id="subject" name="subject" required>
+            </div>
+            <div class="form-group">
+              <label for="message">الرسالة</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">إرسال الرسالة</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-columns">
+          <div class="footer-column">
+            <div class="footer-logo">
+              <h2>الأخبار اليوم</h2>
+            </div>
+            <p class="footer-description">موقع إخباري شامل يغطي كافة الأحداث المحلية والعالمية في مختلف المجالات بمهنية وموضوعية.</p>
+          </div>
+          <div class="footer-column">
+            <h3>أقسام الموقع</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">الرئيسية</a></li>
+              <li><a href="sports.html">الرياضة</a></li>
+              <li><a href="culture.html">الثقافة</a></li>
+              <li><a href="economy.html">الاقتصاد</a></li>
+              <li><a href="technology.html">التكنولوجيا</a></li>
+              <li><a href="health.html">الصحة</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>روابط مهمة</h3>
+            <ul class="footer-links">
+              <li><a href="about.html">من نحن</a></li>
+              <li><a href="contact.html">تواصل معنا</a></li>
+              <li><a href="privacy.html">سياسة الخصوصية</a></li>
+              <li><a href="terms.html">شروط الاستخدام</a></li>
+              <li><a href="careers.html">وظائف شاغرة</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>النشرة الإخبارية</h3>
+            <p>اشترك في نشرتنا الإخبارية للحصول على آخر الأخبار والتحديثات.</p>
+            <form class="newsletter-form">
+              <input type="email" placeholder="البريد الإلكتروني" required>
+              <button type="submit">اشتراك</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="copyright">جميع الحقوق محفوظة &copy; 2025 الأخبار اليوم</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript Files -->
+  <script src="js/main.js"></script>
+  <script src="js/news-ticker.js"></script>
+</body>
+</html>
